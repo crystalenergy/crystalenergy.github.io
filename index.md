@@ -141,7 +141,7 @@
 </div>
 
 <script>
-(function(){
+document.addEventListener('DOMContentLoaded',function(){
   var tables=[].slice.call(document.querySelectorAll('table')).filter(function(t){
     var h=t.querySelector('th'); return h && h.textContent.trim()==='作品名';
   });
@@ -181,7 +181,7 @@
     document.getElementById(id).addEventListener('change',apply);
   });
   apply();
-})();
+});
 </script>
 
 ## ガンダムシリーズ枠
