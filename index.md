@@ -91,6 +91,8 @@
 - プリンセスコネクトリダイブ 推しはキャル、コッコロ、ユイ。クラン（エターナル）リーダー
 　
 -ウマ娘 プリティーダービー　推しはサトノダイヤモンド、メジロマックイーン。サークル（ウマい房）リーダー
+
+- アークナイツ：エンドフィールド 推しはペリカ、スー。
 をプレイ中
 
 # スポーツ観戦
@@ -111,6 +113,75 @@
 シナリオ:メイン、サイドストーリーの質、作品の進行速度、まとめ方、キャラ個々の掘り下げ度等
 これらを考慮しながらのレビューになっています。
 ※全話視聴後にレビューする形を取っています。途中で切った作品は対象外です。
+
+
+<div class="ce-perfect">
+<strong>🏆 4項目すべて10点の満点作品（8作）</strong><br>
+銀河英雄伝説／ALDNOAH.ZERO／甲鉄城のカバネリ／Vivy -Fluorite Eye's Song-／魔法少女リリカルなのは The MOVIE 2nd A's／ガールズ＆パンツァー 劇場版／君の名は。／天気の子
+</div>
+
+<div class="ce-recent">
+<strong>🆕 最近追加した評価</strong><br>
+塩対応の佐藤さんが俺にだけ甘い（8.5）／千歳くんはラムネ瓶のなか 第2クール（7.25）／追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。（7.5）／世界最強の魔女、始めました（7.5）／獣王武神ダンデヴァイン（7.25）／帰還者の魔法は特別です 第2期（6.75）
+</div>
+
+<div class="ce-controls">
+<input type="search" id="ce-search" placeholder="作品名で検索（例：ガンダム、佐藤さん）">
+<div style="margin-top:10px">
+<label><input type="checkbox" id="ce-rec"> おすすめ（総合7点以上）だけ</label>
+<label>並び替え
+<select id="ce-sort">
+<option value="orig">元の順番</option>
+<option value="desc">総合点が高い順</option>
+<option value="asc">総合点が低い順</option>
+</select></label>
+<span id="ce-count"></span>
+</div>
+</div>
+
+<script>
+(function(){
+  var tables=[].slice.call(document.querySelectorAll('table')).filter(function(t){
+    var h=t.querySelector('th'); return h && h.textContent.trim()==='作品名';
+  });
+  tables.forEach(function(t){
+    var rows=[].slice.call(t.querySelectorAll('tbody tr'));
+    rows.forEach(function(r,i){ r.dataset.ceOrig=i; });
+  });
+  function score(r){
+    var cells=r.querySelectorAll('td'); if(cells.length<6) return -1;
+    var v=parseFloat(cells[5].textContent); return isNaN(v)?-1:v;
+  }
+  function apply(){
+    var q=document.getElementById('ce-search').value.trim().toLowerCase();
+    var rec=document.getElementById('ce-rec').checked;
+    var sort=document.getElementById('ce-sort').value;
+    var shown=0;
+    tables.forEach(function(t){
+      var body=t.querySelector('tbody'); if(!body) return;
+      var rows=[].slice.call(body.querySelectorAll('tr'));
+      rows.sort(function(a,b){
+        if(sort==='desc') return score(b)-score(a);
+        if(sort==='asc') return score(a)-score(b);
+        return a.dataset.ceOrig-b.dataset.ceOrig;
+      });
+      rows.forEach(function(r){
+        body.appendChild(r);
+        var title=r.querySelector('td').textContent.toLowerCase();
+        var ok=(!q||title.indexOf(q)>=0)&&(!rec||score(r)>=7);
+        r.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+    });
+    document.getElementById('ce-count').textContent=shown+'件表示中';
+  }
+  ['ce-search','ce-rec','ce-sort'].forEach(function(id){
+    document.getElementById(id).addEventListener('input',apply);
+    document.getElementById(id).addEventListener('change',apply);
+  });
+  apply();
+})();
+</script>
 
 ## ガンダムシリーズ枠
 
