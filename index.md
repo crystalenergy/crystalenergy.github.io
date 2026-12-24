@@ -78,7 +78,7 @@
 
 ## メインデバイス
 
-- iPhone15 pro 
+- iPhone Duo
 - iPad pro 12.9 第5世代
 - Apple Watch ultra２
 - M1　MacBook Pro 14インチ
