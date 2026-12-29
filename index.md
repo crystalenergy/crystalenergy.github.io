@@ -85,6 +85,8 @@
 - Air Pods pro 第2世代
 - AirPods Max 2
 
+- Apple TV 4K
+
 ## ソシャゲ
 
 
