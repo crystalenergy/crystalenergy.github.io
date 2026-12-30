@@ -194,7 +194,6 @@ document.addEventListener('DOMContentLoaded',function(){
 - すだちの魔王城（最速：12月31日（木）23:30 Amazon Prime Video）
 - おデブ悪女に転生したら、なぜかラスボス王子様に執着されています（最速：1月1日（金）25:00 dアニメストア）
 - ゾンビのあふれた世界で俺だけが襲われない（最速：1月1日（金）25:00 dアニメストア）
-- 新 美味しんぼ（最速：1月1日（金）26:00 Amazon Prime Video）
 
 ## ガンダムシリーズ枠
 
