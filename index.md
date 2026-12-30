@@ -187,6 +187,10 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 </script>
 
+## 2027年冬アニメ視聴中
+
+- スピリットサークル（最速：12月27日（日）18:00 Netflix）
+
 ## ガンダムシリーズ枠
 
 |作品名|アニメーション|サウンド|キャラクター|シナリオ|総合|
