@@ -1823,7 +1823,6 @@ document.addEventListener('DOMContentLoaded',function(){
 |ベルサイユのばら|9|9|8|8|8.5|
 |超かぐや姫！|9|9|9|9|9|
 |異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～|8|8|8|8|8|
-
 |映画 ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party|9|<span style="color: red; ">10</span>|<span style="color: red; ">10</span>|9|9.5|
 
 - [先頭へ](#目次)
